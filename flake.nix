@@ -58,6 +58,12 @@
 
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
+    nixpkgs-patcher.url = "github:gepbird/nixpkgs-patcher";
+
+    nixpkgs-patch-vbox = {
+      url = "https://github.com/NixOS/nixpkgs/pull/594659.diff";
+      flake = false;
+    };
 
     camasca = {
       url = "https://git.uku3lig.net/uku/camasca/archive/main.tar.gz";

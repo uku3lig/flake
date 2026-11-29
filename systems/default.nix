@@ -13,7 +13,7 @@ let
       system,
       username ? "julie",
     }:
-    inputs.nixpkgs.lib.nixosSystem {
+    inputs.nixpkgs-patcher.lib.nixosSystem {
       inherit system;
 
       modules = [
