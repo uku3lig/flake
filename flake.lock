@@ -279,6 +279,18 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
       }
     },
+    "nixpkgs-patch-intellij": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-NsOu3p1suncjAfglKaxHndLvxGhLKUn6ugdS/AE2l/E=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/592196.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/592196.diff"
+      }
+    },
     "nixpkgs-patch-vbox": {
       "flake": false,
       "locked": {
@@ -346,6 +358,7 @@
         "nix-index-database": "nix-index-database",
         "nixos-wsl": "nixos-wsl",
         "nixpkgs": "nixpkgs",
+        "nixpkgs-patch-intellij": "nixpkgs-patch-intellij",
         "nixpkgs-patch-vbox": "nixpkgs-patch-vbox",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "ritornello": "ritornello",

@@ -65,6 +65,11 @@
       flake = false;
     };
 
+    nixpkgs-patch-intellij = {
+      url = "https://github.com/NixOS/nixpkgs/pull/592196.diff";
+      flake = false;
+    };
+
     camasca = {
       url = "https://git.uku3lig.net/uku/camasca/archive/main.tar.gz";
       inputs.nixpkgs.follows = "nixpkgs";
