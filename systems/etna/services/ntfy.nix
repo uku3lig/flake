@@ -39,4 +39,12 @@ in
       }
     ];
   };
+
+  systemd.services.ntfy-sh = {
+    after = [ "postgresql.service" ];
+    serviceConfig = {
+      Restart = "always";
+      RestartSec = "5s";
+    };
+  };
 }
