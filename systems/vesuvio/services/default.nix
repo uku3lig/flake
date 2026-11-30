@@ -2,7 +2,7 @@
   imports = [
     ./element-call.nix
     ./gatus.nix
-    # ./nitter.nix
+    ./nitter
     ./pocket-id.nix
   ];
 }
