@@ -4,7 +4,10 @@
 
   services.desktopManager.plasma6.enable = true;
 
-  programs.ssh.startAgent = false;
+  programs = {
+    ssh.startAgent = false;
+    kdeconnect.enable = true;
+  };
 
   environment = {
     systemPackages = with pkgs; [
