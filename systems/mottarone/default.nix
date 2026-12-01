@@ -11,7 +11,11 @@
     ./urbackup.nix
   ];
 
-  boot.blacklistedKernelModules = [ "kvm_intel" ];
+  boot.blacklistedKernelModules = [
+    "kvm_intel"
+    "pn533"
+    "pn533_usb"
+  ];
 
   environment.systemPackages = with pkgs; [
     apache-directory-studio
@@ -70,6 +74,8 @@
   };
 
   services = {
+    pcscd.enable = true;
+
     glpiAgent = {
       enable = true;
       settings = {
