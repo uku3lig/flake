@@ -60,11 +60,6 @@
     nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     nixpkgs-patcher.url = "github:gepbird/nixpkgs-patcher";
 
-    nixpkgs-patch-vbox = {
-      url = "https://github.com/NixOS/nixpkgs/pull/594659.diff";
-      flake = false;
-    };
-
     nixpkgs-patch-intellij = {
       url = "https://github.com/NixOS/nixpkgs/pull/592196.diff";
       flake = false;
