@@ -75,6 +75,13 @@
 
   services = {
     pcscd.enable = true;
+    netbird.clients.wt0 = {
+      port = 51821;
+      ui.enable = true;
+      openFirewall = true;
+      openInternalFirewall = true;
+      dns-resolver.address = "127.0.0.123";
+    };
 
     glpiAgent = {
       enable = true;
@@ -100,6 +107,8 @@
     "L+ /opt/liberica-17 - - - - ${camascaPkgs.liberica-17}"
     "r /home/${username}/Downloads/*.jnlp"
   ];
+
+  users.users.${username}.extraGroups = [ "netbird-wt0" ];
 
   programs.virt-manager.enable = lib.mkForce false;
   virtualisation.libvirtd.enable = lib.mkForce false;
