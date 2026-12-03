@@ -193,13 +193,15 @@
       "locked": {
         "lastModified": 1793742690,
         "narHash": "sha256-Kx1YbZvNEUVjz4Xpjh/Li8SjKOxiGyVQ3zvyCNqu22k=",
+        "owner": "uku3lig",
+        "repo": "mcsr-nixos",
         "rev": "665b5871478dab687c1b140e471d594d842c8e0b",
-        "type": "tarball",
-        "url": "https://git.uku3lig.net/api/v1/repos/uku/mcsr-nixos/archive/665b5871478dab687c1b140e471d594d842c8e0b.tar.gz"
+        "type": "github"
       },
       "original": {
-        "type": "tarball",
-        "url": "https://git.uku3lig.net/uku/mcsr-nixos/archive/main.tar.gz"
+        "owner": "uku3lig",
+        "repo": "mcsr-nixos",
+        "type": "github"
       }
     },
     "mystia": {

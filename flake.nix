@@ -148,7 +148,7 @@
     };
 
     mcsr-nixos = {
-      url = "https://git.uku3lig.net/uku/mcsr-nixos/archive/main.tar.gz";
+      url = "github:uku3lig/mcsr-nixos";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
