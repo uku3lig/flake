@@ -64,6 +64,17 @@ in
 
     commonHttpConfig = ''
       access_log off;
+
+      # https://gixy.io/plugins/try_files_is_evil_too/
+      open_file_cache          max=10000 inactive=30s;
+      open_file_cache_valid    60s;
+      open_file_cache_min_uses 2;
+      open_file_cache_errors   on;
+
+      # set dns resolver, otherwise names are only resolved at startup
+      resolver 127.0.0.1 valid=30s;
+
+      add_header_inherit on;
     '';
   };
 }

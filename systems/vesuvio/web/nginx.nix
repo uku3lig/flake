@@ -1,11 +1,20 @@
 # vim: foldmethod=marker
-{ config, _utils, ... }:
+{
+  lib,
+  config,
+  _utils,
+  ...
+}:
 {
   system.julie.nginx.isProxy = true;
 
   services.nginx = {
     enable = true;
     statusPage = true;
+
+    commonHttpConfig = lib.mkAfter ''
+
+    '';
 
     virtualHosts = {
       "localhost".forceSSL = false;
