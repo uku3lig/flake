@@ -44,6 +44,14 @@ in
 
     openssh = {
       enable = true;
+
+      hostKeys = [
+        {
+          type = "mldsa44-ed25519";
+          path = "/etc/ssh/ssh_host_mldsa44_ed25519_key";
+        }
+      ];
+
       settings = {
         PermitRootLogin = "no";
         PasswordAuthentication = false;
@@ -53,6 +61,7 @@ in
 
         # Use key exchange algorithms recommended by `nixpkgs#ssh-audit`
         KexAlgorithms = [
+          "mlkem768nistp256-sha256"
           "mlkem768x25519-sha256"
           "sntrup761x25519-sha512"
         ];
