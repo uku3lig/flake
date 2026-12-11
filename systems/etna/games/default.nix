@@ -1,6 +1,6 @@
 {
   imports = [
     ./minecraft.nix
-    ./satisfactory.nix
+    # ./satisfactory.nix
   ];
 }

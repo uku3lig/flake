@@ -22,9 +22,7 @@ let
   };
 in
 {
-  imports = [
-    techopolis
-  ];
+  imports = [ ];
 
   # TODO: control per-server
   systemd.services.restart-minecraft-servers = {
