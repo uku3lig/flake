@@ -281,33 +281,6 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
       }
     },
-    "nixpkgs-patch-intellij": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-NsOu3p1suncjAfglKaxHndLvxGhLKUn6ugdS/AE2l/E=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/592196.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/592196.diff"
-      }
-    },
-    "nixpkgs-patcher": {
-      "locked": {
-        "lastModified": 1793529490,
-        "narHash": "sha256-AfocpOlYMgrEgE9j0OumoQGe1Uwke4k7vtzfffUl+tE=",
-        "owner": "gepbird",
-        "repo": "nixpkgs-patcher",
-        "rev": "e5f4b45fb4f0fc81dae025c173648cccbefca569",
-        "type": "github"
-      },
-      "original": {
-        "owner": "gepbird",
-        "repo": "nixpkgs-patcher",
-        "type": "github"
-      }
-    },
     "ritornello": {
       "inputs": {
         "crane": [
@@ -348,8 +321,6 @@
         "nix-index-database": "nix-index-database",
         "nixos-wsl": "nixos-wsl",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-patch-intellij": "nixpkgs-patch-intellij",
-        "nixpkgs-patcher": "nixpkgs-patcher",
         "ritornello": "ritornello",
         "rust-overlay": "rust-overlay",
         "topinambour": "topinambour",
