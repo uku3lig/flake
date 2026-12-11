@@ -1,21 +1,14 @@
 { lib, pkgs, ... }:
 let
-  # broken with latest beets, so we use a fork
-  beets-filetote = pkgs.python3Packages.beets-filetote.overrideAttrs {
-    src = pkgs.fetchFromGitHub {
-      owner = "treyturner";
-      repo = "beets-filetote";
-      rev = "6c182af870a495d55052d8520c8ff501b0010947";
-      hash = "sha256-u743aXP6b6TOLKiJACrFFyJB49eAQb0k1cJ1TOfqBqY=";
+  beets-filetote = pkgs.python3Packages.beets-filetote.overrideAttrs (p: {
+    version = "1.4.0";
+
+    src = p.src.overrideAttrs {
+      hash = "sha256-QUihIkVqDfNI8CSF+/+/mqEHCg9hbiVZhOodA/5WrWg=";
     };
 
-    postPatch = ''
-      # remove hard dep on uv version
-      sed -i "s/,<0.12//g" pyproject.toml
-    '';
-
     meta.broken = false;
-  };
+  });
 
   beets = pkgs.python3.pkgs.beets.override {
     pluginOverrides = {
