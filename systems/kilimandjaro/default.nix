@@ -8,7 +8,6 @@
   imports = [
     camasca.nixosModules.asus-numpad
     ../../programs/niri
-    ../../programs/dotnet.nix
   ];
 
   environment.systemPackages = [
