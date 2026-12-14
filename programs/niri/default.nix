@@ -23,7 +23,7 @@ in
 
   programs = {
     niri.enable = true;
-    dms-shell.enable = true;
+    dux-shell.enable = true;
 
     ssh.startAgent = false;
 
