@@ -28,6 +28,7 @@
       "auth.rei.uku.moe"
       "discord-media.rei.uku.moe"
       "im.uku.moe"
+      "kani.uku.moe"
       "nit.uku.moe"
       "pocket.uku.moe"
       "rei.uku.moe"
