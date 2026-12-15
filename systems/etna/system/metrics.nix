@@ -57,10 +57,6 @@ in
               }
             ];
           }
-          {
-            job_name = "api-rs";
-            static_configs = [ { targets = [ "localhost:5001" ]; } ];
-          }
         ];
       };
     };

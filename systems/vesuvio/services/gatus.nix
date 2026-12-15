@@ -61,7 +61,7 @@ in
         endpoints = [
           (mkHttpEndpoint "Website" "core" "https://uku3lig.net")
 
-          (mkHttpEndpoint "API" "etna" "https://api.uku3lig.net/downloads/uku")
+          (mkHttpEndpoint "API" "etna" "https://api.uku3lig.net/health")
           (mkHttpEndpoint "Forgejo" "etna" "https://git.uku3lig.net")
           (mkHttpEndpoint "Grafana" "etna" "https://grafana.uku3lig.net")
           (mkHttpEndpoint "Immich" "etna" "https://im.uku.moe")
