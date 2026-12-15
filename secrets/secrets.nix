@@ -45,6 +45,7 @@ mkSecrets {
   shared = [
     "frpToken"
     "userPassword"
+    "vlAuthToken"
     "vmAuthToken"
   ];
 

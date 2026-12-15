@@ -6,7 +6,10 @@
 }:
 let
   secrets = _utils.setupSharedSecrets config {
-    secrets = [ "vmAuthToken" ];
+    secrets = [
+      "vlAuthToken"
+      "vmAuthToken"
+    ];
   };
 in
 {
@@ -97,10 +100,26 @@ in
         ];
       };
     };
+
+    vlagent = {
+      enable = true;
+      remoteWrite.url = "https://metrics.uku3lig.net/insert/native";
+      extraArgs = [
+        "-httpListenAddr=127.0.0.1:9429"
+        # vlagent module escapes the args, so we can't subsititute CREDENTIALS_DIRECTORY
+        "-remoteWrite.bearerTokenFile=/run/credentials/vlagent.service/vl_auth_token"
+      ];
+    };
+
+    journald.upload = {
+      enable = true;
+      settings.Upload.URL = "http://localhost:9429/insert/journald";
+    };
   };
 
   systemd = {
     services = {
+      vlagent.serviceConfig.LoadCredential = [ "vl_auth_token:${secrets.get "vlAuthToken"}" ];
       vmagent.serviceConfig.LoadCredential = [ "vm_auth_token:${secrets.get "vmAuthToken"}" ];
       tailscaled.restartIfChanged = false;
     };

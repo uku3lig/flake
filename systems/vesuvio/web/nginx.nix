@@ -93,7 +93,13 @@
       "metrics.uku3lig.net" = {
         # This is strictly a write-only exposure so anything else can explod.
         locations."/".return = "444";
-        locations."~* /api/.*/write".proxyPass = "http://etna:9089";
+        locations."/insert/native".proxyPass = "http://etna:9089"; # victorialogs
+        locations."~* /api/.*/write".proxyPass = "http://etna:9089"; # victoriametrics
+      };
+
+      # protected by oauth2proxy
+      "vlogs.uku3lig.net" = {
+        locations."/".proxyPass = "http://etna:9428";
       };
       # }}}
 

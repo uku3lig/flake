@@ -45,6 +45,9 @@ in
       nginx = {
         proxy = "http://localhost:4180";
         domain = "o2proxy.uku3lig.net";
+        virtualHosts = {
+          "vlogs.uku3lig.net" = { };
+        };
       };
     };
 

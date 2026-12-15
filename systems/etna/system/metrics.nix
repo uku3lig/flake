@@ -6,7 +6,8 @@
 }:
 let
   vmcfg = config.services.victoriametrics;
-  secrets = _utils.setupSharedSecrets config { secrets = [ "vmAuthToken" ]; };
+  vlcfg = config.services.victorialogs;
+
   vmauthEnv = _utils.setupSingleSecret config "vmauthEnv" { };
   grafanaKey = _utils.setupSingleSecret config "grafanaKey" {
     owner = "grafana";
@@ -16,7 +17,6 @@ in
 {
   imports = [
     mystia.nixosModules.vmauth
-    secrets.generate
     vmauthEnv.generate
     grafanaKey.generate
   ];
@@ -38,6 +38,12 @@ in
       enable = true;
       listenAddress = "127.0.0.1:9090";
       retentionPeriod = "5y";
+    };
+
+    victorialogs = {
+      enable = true;
+      listenAddress = ":9428";
+      extraOptions = [ "-retentionPeriod=90d" ];
     };
 
     vmagent = {
@@ -69,6 +75,10 @@ in
         {
           bearer_token = "%{VM_AUTH_TOKEN}";
           url_prefix = "http://${vmcfg.listenAddress}";
+        }
+        {
+          bearer_token = "%{VL_AUTH_TOKEN}";
+          url_prefix = "http://localhost${vlcfg.listenAddress}";
         }
       ];
     };
