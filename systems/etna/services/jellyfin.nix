@@ -1,20 +1,10 @@
 { lib, pkgs, ... }:
 let
-  beets-filetote = pkgs.python3Packages.beets-filetote.overrideAttrs (p: {
-    version = "1.4.0";
-
-    src = p.src.overrideAttrs {
-      hash = "sha256-QUihIkVqDfNI8CSF+/+/mqEHCg9hbiVZhOodA/5WrWg=";
-    };
-
-    meta.broken = false;
-  });
-
   beets = pkgs.python3.pkgs.beets.override {
     pluginOverrides = {
       filetote = {
         enable = true;
-        propagatedBuildInputs = [ beets-filetote ];
+        propagatedBuildInputs = [ pkgs.python3Packages.beets-filetote ];
       };
     };
   };
