@@ -30,11 +30,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796849337,
-        "narHash": "sha256-qWdiy8UntD89lO/qKWi3jeRo1W9VRzuxarvftFs0R1w=",
+        "lastModified": 1797330983,
+        "narHash": "sha256-Lp6eQGUqhWpfUKMsKzSiCMsvNal//yPfuLvwgiezZ0c=",
         "owner": "uku3lig",
         "repo": "api-rs",
-        "rev": "c99bdc654784c234b07d3bf892e59d891066b9ea",
+        "rev": "34b76ada19b3e1de538c8be13f0774315df79355",
         "type": "github"
       },
       "original": {
