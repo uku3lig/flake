@@ -19,6 +19,7 @@
       "memos.uku3lig.net"
       "metrics.uku3lig.net"
       "ntfy.uku3lig.net"
+      "o2proxy.uku3lig.net"
       "paper.uku3lig.net"
       "status.uku3lig.net"
       "wiki.uku3lig.net"

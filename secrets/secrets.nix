@@ -86,6 +86,8 @@ mkSecrets {
     "livekitKey"
     "maddyEnv"
     "nitterAccounts"
+    "o2proxyClientSecret"
+    "o2proxyCookieSecret"
     "pocketIdEnv"
     "roundcubeDbPass"
     "rspamdPassword"
