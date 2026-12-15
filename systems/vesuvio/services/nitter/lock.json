@@ -3,17 +3,6 @@
     {
       "method": "fetchzip",
       "packages": [
-        "jester"
-      ],
-      "path": "/nix/store/dfryff87ql88k6sy7f82qbi45hikc9jf-source",
-      "rev": "nitely-regex",
-      "sha256": "0rdkxaw8m5vjr4vpmvkqf01xd3dxkmgdyg21fh1lr2g4x62b0fc4",
-      "srcDir": "",
-      "url": "https://github.com/eveeifyeve/jester/archive/nitely-regex.tar.gz"
-    },
-    {
-      "method": "fetchzip",
-      "packages": [
         "markdown"
       ],
       "path": "/nix/store/qlviibclsw5fchbgzv8gg3li9ww3nh74-source",
@@ -25,26 +14,13 @@
     {
       "method": "fetchzip",
       "packages": [
-        "regex"
+        "jester"
       ],
-      "path": "/nix/store/dzsl7qv2lrbyffyfd03p8vc39xhz2ch7-source",
-      "ref": "v0.27.0",
-      "rev": "a0f1df6a6512340df9ababe59f55140c94a2200f",
-      "sha256": "18clc7v14cyw12kfcv70nbsahyf5a64v4ryjc3sjzlhwiz54yah9",
-      "srcDir": "src",
-      "url": "https://github.com/nitely/nim-regex/archive/a0f1df6a6512340df9ababe59f55140c94a2200f.tar.gz"
-    },
-    {
-      "method": "fetchzip",
-      "packages": [
-        "httpbeast"
-      ],
-      "path": "/nix/store/hx85br48sjcridmda4l35cx7c9imxabg-source",
-      "ref": "v0.4.1",
-      "rev": "abc13d11c210b614960fe8760e581d44cfb2e3e9",
-      "sha256": "1x12ypfj341gjg3rh7zjq1wns8rngfyky6gqgb92lyhlvs7h4xzj",
-      "srcDir": "src",
-      "url": "https://github.com/dom96/httpbeast/archive/abc13d11c210b614960fe8760e581d44cfb2e3e9.tar.gz"
+      "path": "/nix/store/dfryff87ql88k6sy7f82qbi45hikc9jf-source",
+      "rev": "00f6536",
+      "sha256": "0rdkxaw8m5vjr4vpmvkqf01xd3dxkmgdyg21fh1lr2g4x62b0fc4",
+      "srcDir": "",
+      "url": "https://github.com/dom96/jester/archive/00f6536.tar.gz"
     },
     {
       "method": "fetchzip",
@@ -81,6 +57,18 @@
       "sha256": "1v4rz42lwcazs6isi3kmjylkisr84mh0kgmlqycx4i885dn3g0l4",
       "srcDir": "",
       "url": "https://github.com/cheatfate/nimcrypto/archive/e2d05807e9df5e72a90eec168d078e6eceac87ed.tar.gz"
+    },
+    {
+      "method": "fetchzip",
+      "packages": [
+        "regex"
+      ],
+      "path": "/nix/store/dzsl7qv2lrbyffyfd03p8vc39xhz2ch7-source",
+      "ref": "v0.27.0",
+      "rev": "a0f1df6a6512340df9ababe59f55140c94a2200f",
+      "sha256": "18clc7v14cyw12kfcv70nbsahyf5a64v4ryjc3sjzlhwiz54yah9",
+      "srcDir": "src",
+      "url": "https://github.com/nitely/nim-regex/archive/a0f1df6a6512340df9ababe59f55140c94a2200f.tar.gz"
     },
     {
       "method": "fetchzip",
@@ -192,25 +180,14 @@
     {
       "method": "fetchzip",
       "packages": [
-        "unicodedb"
+        "httpbeast"
       ],
-      "path": "/nix/store/gxdmxzyyhmfyvybmhq6g1b1wgs7iy7an-source",
-      "ref": "v0.14.1",
-      "rev": "b70aac15a3fdc7647997bd6cd10bccd8b2c00e54",
-      "sha256": "00z5z1m14gw266ld7yy3gvnm08d1kgij66cg4h76yllkc1k1xk0s",
+      "path": "/nix/store/hx85br48sjcridmda4l35cx7c9imxabg-source",
+      "ref": "v0.4.1",
+      "rev": "abc13d11c210b614960fe8760e581d44cfb2e3e9",
+      "sha256": "1x12ypfj341gjg3rh7zjq1wns8rngfyky6gqgb92lyhlvs7h4xzj",
       "srcDir": "src",
-      "url": "https://github.com/nitely/nim-unicodedb/archive/b70aac15a3fdc7647997bd6cd10bccd8b2c00e54.tar.gz"
-    },
-    {
-      "method": "fetchzip",
-      "packages": [
-        "asynctools"
-      ],
-      "path": "/nix/store/qdiiihi53gmbwbj06qa16p8qpks9lvw7-source",
-      "rev": "0e6bdc3ed5bae8c7cc9",
-      "sha256": "111dzyvqlg1r1jngcz3d9px8kfbxpcdi8phs26bxkmbxzjkwrmmv",
-      "srcDir": "",
-      "url": "https://github.com/cheatfate/asynctools/archive/0e6bdc3ed5bae8c7cc9.tar.gz"
+      "url": "https://github.com/dom96/httpbeast/archive/abc13d11c210b614960fe8760e581d44cfb2e3e9.tar.gz"
     },
     {
       "method": "fetchzip",
@@ -239,6 +216,18 @@
     {
       "method": "fetchzip",
       "packages": [
+        "unicodedb"
+      ],
+      "path": "/nix/store/gxdmxzyyhmfyvybmhq6g1b1wgs7iy7an-source",
+      "ref": "v0.14.1",
+      "rev": "b70aac15a3fdc7647997bd6cd10bccd8b2c00e54",
+      "sha256": "00z5z1m14gw266ld7yy3gvnm08d1kgij66cg4h76yllkc1k1xk0s",
+      "srcDir": "src",
+      "url": "https://github.com/nitely/nim-unicodedb/archive/b70aac15a3fdc7647997bd6cd10bccd8b2c00e54.tar.gz"
+    },
+    {
+      "method": "fetchzip",
+      "packages": [
         "sha1"
       ],
       "path": "/nix/store/a6a0ycxsaxpqks42aq9wicj8ars7z7ai-source",
@@ -247,6 +236,17 @@
       "sha256": "00zvvd8ssy22srg74xzapknmgmi82v534npjdrk5805shswfhqdm",
       "srcDir": "",
       "url": "https://github.com/onionhammer/sha1/archive/92ccc5800bb0ac4865b275a2ce3c1544e98b48bc.tar.gz"
+    },
+    {
+      "method": "fetchzip",
+      "packages": [
+        "asynctools"
+      ],
+      "path": "/nix/store/qdiiihi53gmbwbj06qa16p8qpks9lvw7-source",
+      "rev": "0e6bdc3ed5bae8c7cc9",
+      "sha256": "111dzyvqlg1r1jngcz3d9px8kfbxpcdi8phs26bxkmbxzjkwrmmv",
+      "srcDir": "",
+      "url": "https://github.com/cheatfate/asynctools/archive/0e6bdc3ed5bae8c7cc9.tar.gz"
     }
   ]
 }
