@@ -1,16 +1,6 @@
 { lib, pkgs, ... }:
-let
-  beets = pkgs.python3.pkgs.beets.override {
-    pluginOverrides = {
-      filetote = {
-        enable = true;
-        propagatedBuildInputs = [ pkgs.python3Packages.beets-filetote ];
-      };
-    };
-  };
-in
 {
-  environment.systemPackages = [ beets ];
+  environment.systemPackages = [ pkgs.beets ];
 
   services.jellyfin = {
     enable = true;
@@ -34,7 +24,6 @@ in
         "badfiles" # check for corrupted files [beet bad]
         "web" # webui for browsing [beet web]
         "edit" # edit data of files and albums [beet edit]
-        "filetote" # import extra files
       ];
 
       paths = {
@@ -45,7 +34,6 @@ in
 
       # plugin configs
       badfiles.check_on_import = true;
-      filetote.extensions = ".*";
     };
   };
 }
