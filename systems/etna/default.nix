@@ -101,4 +101,19 @@ in
     docker.enable = true;
     oci-containers.backend = "docker";
   };
+
+  system.replaceDependencies.replacements = [
+    {
+      oldDependency = pkgs.btop;
+      newDependency = pkgs.btop.overrideAttrs (p: {
+        patches = [
+          (pkgs.fetchpatch2 {
+            url = "https://github.com/aristocratos/btop/pull/1978.diff";
+            hash = "sha256-lTwUtW1Kd+plZ0pWifSFcoMAR10kLTIqjrqQpW81OFA=";
+          })
+        ]
+        ++ (p.patches or [ ]);
+      });
+    }
+  ];
 }
