@@ -4,9 +4,8 @@
     enable = true;
     host = "0.0.0.0";
 
-    settings = null;
     mediaLocation = "/data/immich";
-    accelerationDevices = [ "/dev/dri/renderD128" ];
+    accelerationDevices = [ "/dev/dri/renderD129" ];
 
     environment = {
       TZ = "Europe/Paris";
