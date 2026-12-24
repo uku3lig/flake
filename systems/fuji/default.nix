@@ -106,6 +106,10 @@ in
               "steam://open/bigpicture"
             ];
           }
+          {
+            title = "PrismLauncher";
+            command = [ "/run/current-system/sw/bin/prismlauncher" ];
+          }
         ];
       };
     };
