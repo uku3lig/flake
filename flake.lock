@@ -398,11 +398,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1787045772,
-        "narHash": "sha256-dd3qm5c5A4E9rLL77rANVnlelyGGNnFF6tOe2Ufblkw=",
-        "rev": "d67a71a7887a2d40d2ca6aa47d4b81277dec2905",
+        "lastModified": 1798221615,
+        "narHash": "sha256-B5Fdiz6sjPrra8SeFJhEvK0Uz83F/GYvc7FDNB5uGXA=",
+        "rev": "a6acea4c5a459b2bac88297b14f8fad1127090e8",
         "type": "tarball",
-        "url": "https://git.uku3lig.net/api/v1/repos/uku/ukubot-ts/archive/d67a71a7887a2d40d2ca6aa47d4b81277dec2905.tar.gz"
+        "url": "https://git.uku3lig.net/api/v1/repos/uku/ukubot-ts/archive/a6acea4c5a459b2bac88297b14f8fad1127090e8.tar.gz"
       },
       "original": {
         "type": "tarball",
