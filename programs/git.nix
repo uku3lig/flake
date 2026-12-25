@@ -42,6 +42,7 @@
 
     ".config/lazygit/config.yml".text = lib.generators.toYAML { } {
       git.autoFetch = false;
+      update.method = "never";
     };
   };
 }
