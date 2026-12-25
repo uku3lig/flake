@@ -8,6 +8,7 @@
   imports = [
     camasca.nixosModules.asus-numpad
     ../../programs/niri
+    ../../programs/jay
   ];
 
   environment.systemPackages = [
