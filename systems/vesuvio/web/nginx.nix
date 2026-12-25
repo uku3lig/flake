@@ -94,7 +94,7 @@
         # This is strictly a write-only exposure so anything else can explod.
         locations."/".return = "444";
         locations."/insert/native".proxyPass = "http://etna:9089"; # victorialogs
-        locations."~* /api/.*/write".proxyPass = "http://etna:9089"; # victoriametrics
+        locations."~* ^/api/.*/write".proxyPass = "http://etna:9089"; # victoriametrics
       };
 
       # protected by oauth2proxy

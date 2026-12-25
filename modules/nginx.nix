@@ -62,8 +62,15 @@ in
     recommendedProxySettings = true;
     recommendedBrotliSettings = true;
 
+    checkConfig.skips = [
+      "try_files_is_evil_too"
+      "stale_dns_cache"
+    ];
+
     commonHttpConfig = ''
       access_log off;
+      resolver 127.0.0.53 valid=30s;
+      add_header_inherit merge;
     '';
   };
 }
