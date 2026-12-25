@@ -20,4 +20,8 @@ inputs: final: prev: {
       ];
     }
   );
+
+  tauon = prev.tauon.overrideAttrs {
+    pname = "tauon-music-box";
+  };
 }
