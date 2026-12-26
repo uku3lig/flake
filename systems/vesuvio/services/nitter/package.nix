@@ -7,18 +7,18 @@
 }:
 buildNimPackage (finalAttrs: {
   pname = "shitter";
-  version = "0-unstable-2026-12-12";
+  version = "2026.12.26";
 
   src = fetchFromCodeberg {
     owner = "shitter";
     repo = "shitter";
-    rev = "9a309eb2966da2659ea581470470b6396a114859";
-    hash = "sha256-yr7KGAR4gdhHGxjLK2HQa5Kr0lk8ekwTHP/bRWyoU+E=";
+    tag = finalAttrs.version;
+    hash = "sha256-K0lBEtRvirt6RmwK3p75yGobikLMeh4IR0BnAuwJcu8=";
   };
 
   lockFile = ./lock.json;
 
-  patches = [ ./0001-fix-move-away-from-pcre.patch ];
+  patches = [ ./0001-chore-replace-markdown-with-re2-compatible-dep.patch ];
 
   nimFlags = [
     "-d:gitHash=${finalAttrs.src.rev}"

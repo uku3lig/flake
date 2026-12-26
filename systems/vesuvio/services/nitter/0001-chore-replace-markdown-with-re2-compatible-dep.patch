@@ -1,0 +1,25 @@
+From 7b497d651433982693c35958fd9b5e085cc47871 Mon Sep 17 00:00:00 2001
+From: uku <hi@uku.moe>
+Date: Sat, 26 Dec 2026 11:54:52 +0100
+Subject: [PATCH] chore: replace markdown with re2-compatible dep
+
+---
+ nitter.nimble | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/nitter.nimble b/nitter.nimble
+index 3013f15..e1d73be 100644
+--- a/nitter.nimble
++++ b/nitter.nimble
+@@ -15,7 +15,7 @@ requires "jester#00f6536a27b8f308c2e1025f3792396a4d703711"
+ requires "karax == 1.5.0"
+ requires "sass == 0.2.0"
+ requires "nimcrypto == 0.7.3"
+-requires "markdown == 0.8.8"
++requires "https://github.com/uku3lig/nim-markdown#regex-compat"
+ requires "htmlparser"
+ requires "packedjson#9e6fbb6"
+ requires "supersnappy == 2.1.4"
+-- 
+2.56.1
+
