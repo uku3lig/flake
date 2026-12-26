@@ -5,11 +5,11 @@
       "packages": [
         "markdown"
       ],
-      "path": "/nix/store/qlviibclsw5fchbgzv8gg3li9ww3nh74-source",
-      "rev": "regex-compat",
-      "sha256": "10aiwpd09j6wn8vrw9mr1jp5h1gpc136s7gafb740k41mls9rl8a",
+      "path": "/nix/store/jbhk1f7kx63rybd6ab9bmf76z2lagpyr-source",
+      "rev": "7db1dfc7d8f43436abf5c18c2b6873a84ec24a35",
+      "sha256": "0vd0mlmz79fxzv2q64k6k9q9apqksav6g3q4q6zas2aikk9lmlkw",
       "srcDir": "src",
-      "url": "https://github.com/uku3lig/nim-markdown/archive/regex-compat.tar.gz"
+      "url": "https://codeberg.org/mv12star/nim-markdown-fork/archive/7db1dfc7d8f43436abf5c18c2b6873a84ec24a35.tar.gz"
     },
     {
       "method": "fetchzip",
